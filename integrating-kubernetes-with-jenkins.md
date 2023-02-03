@@ -1,4 +1,4 @@
-# 1.Install kubernetes CLI plugin
+# 1.Install kubernetes CLI plugin in jenkins and install kubectl also in jenkins
 ------------------------------
 # 2.create service account
 kubectl create serviceaccount jenkins-robot
